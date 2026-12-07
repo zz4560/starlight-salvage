@@ -1,1 +1,47 @@
-placeholder
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星尘远航 · Starlight Salvage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="title-screen" class="overlay">
+    <div class="panel">
+      <h1>星尘远航</h1>
+      <p class="sub">STARLIGHT&nbsp;SALVAGE</p>
+      <p class="story">你是归雁站派出的勘测员。六个未知地点散落在恒星系中——
+      勘测全部六处，并尽可能多地收集星尘，然后活着回来。</p>
+      <div class="controls">
+        <div><b>W / ↑</b> 推进</div>
+        <div><b>A / D</b> 或 <b>← / →</b> 转向</div>
+        <div><b>按住鼠标左键</b> 朝光标方向推进</div>
+        <div><b>S / 空格</b> 刹车</div>
+        <div><b>P</b> 暂停 &nbsp;·&nbsp; <b>M</b> 静音 &nbsp;·&nbsp; <b>R</b> 重开</div>
+      </div>
+      <p class="tip">靠近一颗行星停留片刻即可开始勘测；当心小行星，燃料不足时回归雁站补充。</p>
+      <button id="start-btn">开始勘测</button>
+    </div>
+  </div>
+
+  <div id="end-screen" class="overlay hidden">
+    <div class="panel">
+      <h1 id="end-title">任务完成</h1>
+      <p class="sub" id="end-sub">MISSION COMPLETE</p>
+      <p class="story" id="end-text"></p>
+      <div id="end-stats" class="stats"></div>
+      <button id="restart-btn">再来一次</button>
+    </div>
+  </div>
+
+  <div id="pause-screen" class="overlay hidden">
+    <div class="panel"><h1>已暂停</h1><p class="tip">按 P 继续</p></div>
+  </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
